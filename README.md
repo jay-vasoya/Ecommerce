@@ -306,35 +306,6 @@ CREATE TABLE order_items (
 )
 \`\`\`
 
-## Deployment to GitHub
-
-1. Initialize a git repository:
-\`\`\`bash
-git init
-\`\`\`
-
-2. Add all files:
-\`\`\`bash
-git add .
-\`\`\`
-
-3. Create initial commit:
-\`\`\`bash
-git commit -m "Initial commit: Full-stack e-commerce cart application"
-\`\`\`
-
-4. Add remote repository:
-\`\`\`bash
-git remote add origin https://github.com/yourusername/ecommerce-cart.git
-\`\`\`
-
-5. Push to GitHub:
-\`\`\`bash
-git branch -M main
-git push -u origin main
-\`\`\`
-
-
 ### Backend won't start
 - Ensure Node.js is installed: `node --version`
 - Check if port 5000 is available
